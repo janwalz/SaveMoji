@@ -1,0 +1,12 @@
+# Local development server script
+start-server.sh
+
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
